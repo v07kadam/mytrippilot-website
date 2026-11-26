@@ -1,9 +1,11 @@
 import addExpense from './assets/screens/add-expense.webp'
+import balances from './assets/screens/balances.webp'
 import newTrip from './assets/screens/new-trip.webp'
-import packingCustom from './assets/screens/packing-custom.webp'
-import packingProgress from './assets/screens/packing-progress.webp'
+import packingList from './assets/screens/packing-list.webp'
+import splitDetails from './assets/screens/split-details.webp'
+import tripBudget from './assets/screens/trip-budget.webp'
 import tripDashboard from './assets/screens/trip-dashboard.webp'
-import tripTypes from './assets/screens/trip-types.webp'
+import tripInsights from './assets/screens/trip-insights.webp'
 import illustrationPack from './assets/screens/illustration-pack.webp'
 import illustrationPlan from './assets/screens/illustration-plan.webp'
 import illustrationSplit from './assets/screens/illustration-split.webp'
@@ -19,8 +21,8 @@ export const NAV_LINKS = [
 ]
 
 export const HERO_SCREENS = {
-  back: { src: tripDashboard, alt: 'MyTripPilot trip screen showing total spent, budget bar, invite code and export options' },
-  front: { src: addExpense, alt: 'MyTripPilot Add Expense screen with categories, participants, payer and split type' },
+  back: { src: tripDashboard, alt: 'MyTripPilot trip screen showing total spent, budget progress, reports and sharing options and invite code' },
+  front: { src: addExpense, alt: 'MyTripPilot Add Expense screen with amount, category tiles, date and note' },
 }
 
 export const STATS = [
@@ -33,7 +35,7 @@ export const STATS = [
 export const STEPS = [
   {
     id: 'plan',
-    accent: 'blue',
+    accent: 'teal',
     title: 'Plan group trips together',
     description:
       'Create a trip, invite friends with a 6-character code and track every expense in one shared place. No spreadsheets needed.',
@@ -51,7 +53,7 @@ export const STEPS = [
   },
   {
     id: 'pack',
-    accent: 'orange',
+    accent: 'coral',
     title: 'Pack smart. Export easy.',
     description:
       'Get a packing checklist for your trip type, keep an eye on your budget and export to CSV or PDF in one tap.',
@@ -74,8 +76,8 @@ export const SHOWCASES = [
       'See members, remove or block someone, or leave a trip',
     ],
     screens: [
-      { src: newTrip, alt: 'New Trip form with trip name, members, dates, currency and budget fields' },
-      { src: tripTypes, alt: 'Trip type picker with Cold, Summer, Beach, Resort, Business, City Break, Road Trip, International and Other' },
+      { src: newTrip, alt: 'New Trip form with trip name, members and trip type picker' },
+      { src: tripBudget, alt: 'New Trip form with travel dates, currency chips, budget and cover photo' },
     ],
   },
   {
@@ -88,10 +90,12 @@ export const SHOWCASES = [
       '6 categories: Food, Transport, Accommodation, Activities, Shopping and Other',
       'Tap a name chip to set who paid, no typing',
       'Equal split, or custom amounts with live sum check',
+      'Search and filter expenses by note, person or category',
       'Mark balances as settled once someone pays up',
     ],
     screens: [
-      { src: addExpense, alt: 'Add Expense screen with amount, category chips, participants, paid by and equal or custom split' },
+      { src: splitDetails, alt: 'Add Expense split details with participants, paid by chips, equal split and per-person preview' },
+      { src: balances, alt: 'Balances showing who owes whom with Settled buttons, above trip insights' },
     ],
   },
   {
@@ -101,13 +105,14 @@ export const SHOWCASES = [
     description:
       'Every trip shows total spent against your budget, so overspending never sneaks up on you. Export when the trip is done.',
     points: [
-      'Burn rate bar that turns red when you go over budget',
-      'Spend by category chart to see where the money went',
-      'CSV for Excel or Google Sheets, or a printable PDF report',
+      'Total spent, remaining budget and daily average at a glance',
+      'Trip insights by category, by day and by who paid',
+      'CSV for Excel or Google Sheets, or a PDF report named after your trip',
       'Share a full summary to WhatsApp, email or any app',
     ],
     screens: [
-      { src: tripDashboard, alt: 'Trip screen showing total spent, budget progress, invite code and CSV, PDF Report and Share buttons' },
+      { src: tripDashboard, alt: 'Trip screen showing total spent, budget progress, CSV export, PDF Report and Share summary' },
+      { src: tripInsights, alt: 'Trip insights with total spent, budget, remaining, daily average and a spend by category chart' },
     ],
   },
   {
@@ -119,12 +124,12 @@ export const SHOWCASES = [
     points: [
       'Lists tailored to Cold, Beach, Business, Road Trip and more',
       'Collapsible categories with progress for each one',
+      'Mark items Not needed to leave them out of your progress',
       'Add your own private custom items',
       'Your ticks are yours. Friends keep their own progress',
     ],
     screens: [
-      { src: packingProgress, alt: 'Cold trip packing list showing 26 of 43 items packed' },
-      { src: packingCustom, alt: 'Road trip packing list, all packed, with documents and custom items' },
+      { src: packingList, alt: 'Beach packing list showing 17 of 26 items packed, with Clothing and Personal Care sections' },
     ],
   },
 ]
@@ -174,6 +179,10 @@ export const FAQS = [
   {
     q: 'Does my packing progress affect my friends’ lists?',
     a: 'No. Packed status is saved per person, and your custom checklist items are private to you.',
+  },
+  {
+    q: 'Can I skip packing items I don’t need?',
+    a: 'Yes. Mark an item Not needed and it drops out of your progress. You can restore it any time, and resetting the list keeps those choices.',
   },
 ]
 

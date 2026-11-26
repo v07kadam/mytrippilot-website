@@ -1,27 +1,33 @@
 :root {
-  --navy: #0b3b5c;
-  --navy-deep: #082a42;
-  --ocean: #1769aa;
-  --app-blue: #3498db;
-  --teal: #2ec4b6;
-  --green: #27ae60;
-  --orange: #e67e22;
-  --sun: #f5a623;
-  --ink: #1b2a3a;
-  --muted: #5b6b7b;
-  --line: #e3eaf1;
-  --surface: #ffffff;
-  --sand: #f5f8fb;
+  /* Mirrors the app's dark theme (travel-expense-tracker app/theme/colors.js) */
+  --bg: #101b28;
+  --bg-alt: #142b3b;
+  --bg-deep: #0b131d;
+  --surface: #1c2a3a;
+  --surface-raised: #203b50;
+  --line: rgba(245, 247, 250, 0.08);
+  --line-strong: rgba(245, 247, 250, 0.16);
+  --text: #f5f7fa;
+  --muted: #a9b6c6;
+  --teal: #16a6a0;
+  --teal-bright: #1bb8b1;
+  --teal-deep: #11817c;
+  --teal-soft: rgba(22, 166, 160, 0.16);
+  --coral: #ff806b;
+  --coral-soft: rgba(255, 128, 107, 0.16);
+  --green: #36b77a;
+  --green-soft: rgba(54, 183, 122, 0.16);
 
-  --radius: 14px;
+  --radius: 16px;
   --radius-lg: 24px;
-  --shadow: 0 10px 30px rgba(11, 59, 92, 0.12);
-  --shadow-lg: 0 30px 60px -20px rgba(8, 42, 66, 0.45);
+  --shadow: 0 10px 30px rgba(0, 0, 0, 0.28);
+  --shadow-lg: 0 30px 60px -20px rgba(0, 0, 0, 0.65);
 
   font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
   line-height: 1.6;
-  color: var(--ink);
-  background: var(--surface);
+  color: var(--text);
+  background: var(--bg);
+  color-scheme: dark;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
 }

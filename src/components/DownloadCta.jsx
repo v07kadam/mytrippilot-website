@@ -1,5 +1,5 @@
 import { DOWNLOAD_APP_URL } from '../content.js'
-import packingCustom from '../assets/screens/packing-custom.webp'
+import home from '../assets/screens/home.webp'
 import PhoneFrame from './PhoneFrame.jsx'
 
 export default function DownloadCta() {
@@ -17,7 +17,7 @@ export default function DownloadCta() {
             <a className="btn btn-primary btn-lg" href={DOWNLOAD_APP_URL}>Download App</a>
           </div>
           <div className="cta-media">
-            <PhoneFrame src={packingCustom} alt="Packing list showing All packed and ready" />
+            <PhoneFrame src={home} alt="MyTripPilot home screen with New trip and Join trip options" />
           </div>
         </div>
       </div>
