@@ -10,8 +10,8 @@ import illustrationPack from './assets/screens/illustration-pack.webp'
 import illustrationPlan from './assets/screens/illustration-plan.webp'
 import illustrationSplit from './assets/screens/illustration-split.webp'
 
-// Placeholder until app store / APK download links are available.
-export const DOWNLOAD_APP_URL = '#'
+export const DOWNLOAD_APP_URL =
+  'https://play.google.com/store/apps/details?id=com.vaibhav.mytrippilot'
 
 export const NAV_LINKS = [
   { label: 'How it works', href: '#how-it-works' },
